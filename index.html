@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MoodFlow — Custom Software That Grows Your Business</title>
+    <meta name="description"
+        content="MoodFlow builds custom websites, booking systems, dashboards, and automation tools for small and medium-sized businesses." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <!-- ───────────────── NAVIGATION ───────────────── -->
+    <nav id="navbar">
+        <div class="nav-inner">
+            <a href="#" class="logo">MoodFlow</a>
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#process">Process</a></li>
+                <li><a href="#industries">Industries</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="#services" class="btn-ghost">View Services</a>
+                <a href="#cta" class="btn-primary">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path
+                            d="M8 2v4M16 2v4M3 10h18M5 4h14a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V6a2 2 0 012-2z" />
+                    </svg>
+                    Book Free Consultation
+                </a>
+            </div>
+            <button class="hamburger" id="ham" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#industries">Industries</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#cta" style="color: var(--accent-1)">Book Free Consultation →</a>
+    </div>
+
+    <!-- ───────────────── HERO ───────────────── -->
+    <section id="hero">
+        <div class="hero-bg">
+            <div class="grid-bg"></div>
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+            <div class="orb orb-3"></div>
+        </div>
+
+        <div class="container">
+            <div class="hero-content">
+                <!-- Left: Copy -->
+                <div>
+                    <div class="badge-pill fade-up">
+                        <div class="badge-dot"></div>
+                        Now accepting clients for Q3 2025
+                    </div>
+                    <h1 class="fade-up delay-1">
+                        Custom Software That <span class="gradient-text">Grows Your Business</span>
+                    </h1>
+                    <p class="hero-sub fade-up delay-2">
+                        We build websites, booking systems, dashboards, and automation tools that save time, increase
+                        revenue, and delight customers.
+                    </p>
+                    <div class="hero-actions fade-up delay-3">
+                        <a href="#cta" class="btn-hero-primary">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M8 2v4M16 2v4M3 10h18M5 4h14a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V6a2 2 0 012-2z" />
+                            </svg>
+                            Book a Free Consultation
+                        </a>
+                        <a href="#services" class="btn-hero-secondary">
+                            View Our Services
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right: Dashboard Mockup -->
+                <div class="dashboard-wrap fade-up delay-2">
+                    <div class="dashboard-glow"></div>
+
+                    <div class="float-badge float-badge-1">
+                        <span class="badge-icon">📈</span>
+                        <div class="badge-info">
+                            <span class="badge-main">+142% Revenue</span>
+                            <span class="badge-sub">vs last quarter</span>
+                        </div>
+                    </div>
+
+                    <div class="float-badge float-badge-2">
+                        <span class="badge-icon">⚡</span>
+                        <div class="badge-info">
+                            <span class="badge-main">Deployed Live</span>
+                            <span class="badge-sub">3 weeks delivery</span>
+                        </div>
+                    </div>
+
+                    <div class="dashboard">
+                        <div class="dash-top">
+                            <div class="dot dot-red"></div>
+                            <div class="dot dot-yellow"></div>
+                            <div class="dot dot-green"></div>
+                            <div class="dash-title-bar">MoodFlow Analytics — Serenity Dental</div>
+                        </div>
+                        <div class="dash-body">
+                            <div class="dash-stats">
+                                <div class="stat-card">
+                                    <div class="stat-label">Bookings</div>
+                                    <div class="stat-value">1,284</div>
+                                    <div class="stat-change">↑ 38% this month</div>
+                                </div>
+                                <div class="stat-card">
+                                    <div class="stat-label">Revenue</div>
+                                    <div class="stat-value">$92K</div>
+                                    <div class="stat-change">↑ 21% this month</div>
+                                </div>
+                                <div class="stat-card">
+                                    <div class="stat-label">Retention</div>
+                                    <div class="stat-value">94%</div>
+                                    <div class="stat-change">↑ 12pts vs Q2</div>
+                                </div>
+                            </div>
+                            <div class="dash-chart">
+                                <div class="chart-label">Monthly Bookings</div>
+                                <svg class="chart-svg" viewBox="0 0 460 70" preserveAspectRatio="none">
+                                    <defs>
+                                        <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+                                            <stop offset="0%" stop-color="#4f7cff" stop-opacity="0.4" />
+                                            <stop offset="100%" stop-color="#4f7cff" stop-opacity="0" />
+                                        </linearGradient>
+                                        <linearGradient id="g2" x1="0" y1="0" x2="1" y2="0">
+                                            <stop offset="0%" stop-color="#4f7cff" />
+                                            <stop offset="100%" stop-color="#7b5cf0" />
+                                        </linearGradient>
+                                    </defs>
+                                    <path
+                                        d="M0,55 L40,48 L80,42 L120,38 L160,30 L200,26 L240,20 L280,16 L320,12 L360,8 L400,5 L440,2 L460,1 L460,70 L0,70Z"
+                                        fill="url(#g1)" />
+                                    <path
+                                        d="M0,55 L40,48 L80,42 L120,38 L160,30 L200,26 L240,20 L280,16 L320,12 L360,8 L400,5 L440,2 L460,1"
+                                        fill="none" stroke="url(#g2)" stroke-width="2" stroke-linecap="round" />
+                                    <circle cx="460" cy="1" r="4" fill="#7b5cf0" />
+                                </svg>
+                            </div>
+                            <div class="dash-bottom">
+                                <div class="mini-card">
+                                    <div class="mini-label">Traffic Sources</div>
+                                    <div class="prog-row"><span class="prog-name">Organic</span><span
+                                            class="prog-pct">62%</span></div>
+                                    <div class="progress-bar-wrap">
+                                        <div class="progress-bar" style="width:62%"></div>
+                                    </div>
+                                    <div class="prog-row"><span class="prog-name">Referral</span><span
+                                            class="prog-pct">28%</span></div>
+                                    <div class="progress-bar-wrap">
+                                        <div class="progress-bar"
+                                            style="width:28%;background:linear-gradient(90deg,#7b5cf0,#a855f7)"></div>
+                                    </div>
+                                    <div class="prog-row"><span class="prog-name">Direct</span><span
+                                            class="prog-pct">10%</span></div>
+                                    <div class="progress-bar-wrap">
+                                        <div class="progress-bar"
+                                            style="width:10%;background:linear-gradient(90deg,#06d6a0,#0aa67e)"></div>
+                                    </div>
+                                </div>
+                                <div class="mini-card">
+                                    <div class="mini-label">System Uptime</div>
+                                    <div
+                                        style="display:flex;align-items:center;justify-content:center;height:calc(100% - 26px)">
+                                        <svg viewBox="0 0 80 80" width="80" height="80">
+                                            <circle cx="40" cy="40" r="32" fill="none" stroke="rgba(255,255,255,0.06)"
+                                                stroke-width="8" />
+                                            <circle cx="40" cy="40" r="32" fill="none" stroke="url(#g2)"
+                                                stroke-width="8" stroke-dasharray="196" stroke-dashoffset="5"
+                                                stroke-linecap="round" transform="rotate(-90 40 40)" />
+                                            <text x="40" y="38" text-anchor="middle" fill="#f0f2ff" font-size="13"
+                                                font-weight="700" font-family="Syne,sans-serif">99.9%</text>
+                                            <text x="40" y="52" text-anchor="middle" fill="#8892b0" font-size="9"
+                                                font-family="DM Sans,sans-serif">uptime</text>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ───────────────── TRUST BAR ───────────────── -->
+    <section id="trust">
+        <div class="container">
+            <div class="trust-inner">
+                <div class="trust-badge fade-up">
+                    <div class="trust-icon c-green">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#06d6a0" stroke-width="2.5">
+                            <path d="M13 10V3L4 14h7v7l9-11h-7z" />
+                        </svg>
+                    </div>
+                    Fast Delivery
+                </div>
+                <div class="trust-badge fade-up delay-1">
+                    <div class="trust-icon c-blue">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8aabff" stroke-width="2.5">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                        </svg>
+                    </div>
+                    Secure Solutions
+                </div>
+                <div class="trust-badge fade-up delay-2">
+                    <div class="trust-icon c-purple">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#b89fff" stroke-width="2.5">
+                            <path
+                                d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z" />
+                        </svg>
+                    </div>
+                    Scalable Architecture
+                </div>
+                <div class="trust-badge fade-up delay-3">
+                    <div class="trust-icon c-orange">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#ffa600" stroke-width="2.5">
+                            <path d="M18 20V10M12 20V4M6 20v-6" />
+                        </svg>
+                    </div>
+                    Ongoing Support
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ───────────────── SERVICES ───────────────── -->
+    <section id="services">
+        <div class="container">
+            <div class="section-header fade-up">
+                <div class="section-label">What We Build</div>
+                <h2 class="section-title">Software Solutions <span class="gradient-text">Tailored to You</span></h2>
+                <p class="section-sub">Every product we build is engineered from scratch for your business — not a
+                    template, not a compromise.</p>
+            </div>
+            <div class="services-grid">
+
+                <div class="service-card fade-up">
+                    <div class="service-icon c-blue-solid">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8aabff" stroke-width="2"
+                            stroke-linecap="round">
+                            <rect x="3" y="3" width="18" height="18" rx="3" />
+                            <path d="M3 9h18M9 21V9" />
+                        </svg>
+                    </div>
+                    <div class="service-title">Custom Business Websites</div>
+                    <div class="service-desc">Modern, high-converting websites designed to attract customers, build
+                        trust, and turn visitors into loyal clients. Built with performance and SEO from day one.</div>
+                    <a href="#cta" class="learn-more">
+                        Learn More
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="service-card fade-up delay-1">
+                    <div class="service-icon c-purple-solid">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b89fff" stroke-width="2"
+                            stroke-linecap="round">
+                            <path
+                                d="M8 2v4M16 2v4M3 10h18M5 4h14a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V6a2 2 0 012-2z" />
+                            <circle cx="12" cy="15" r="2" />
+                        </svg>
+                    </div>
+                    <div class="service-title">Booking Systems</div>
+                    <div class="service-desc">Automated scheduling and reservation systems that reduce no-shows by up to
+                        60%, send smart reminders, and let customers book 24/7 without staff involvement.</div>
+                    <a href="#cta" class="learn-more">
+                        Learn More
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="service-card fade-up delay-2">
+                    <div class="service-icon c-green-solid">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#06d6a0" stroke-width="2"
+                            stroke-linecap="round">
+                            <path d="M12 3a6 6 0 00-6 6 6 6 0 006 6 6 6 0 006-6 6 6 0 00-6-6z" />
+                            <path d="M3 12H1M23 12h-2M12 1V3M12 21v2" />
+                            <path d="M5.6 5.6L4.2 4.2M19.8 19.8l-1.4-1.4M18.4 5.6l1.4-1.4M4.2 19.8l1.4-1.4" />
+                        </svg>
+                    </div>
+                    <div class="service-title">Workflow Automation</div>
+                    <div class="service-desc">Streamline repetitive tasks and connect your business tools for maximum
+                        efficiency. From CRM syncing to invoice generation — we eliminate the manual work.</div>
+                    <a href="#cta" class="learn-more">
+                        Learn More
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="service-card fade-up delay-3">
+                    <div class="service-icon c-orange-solid">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffa600" stroke-width="2"
+                            stroke-linecap="round">
+                            <path d="M18 20V10M12 20V4M6 20v-6" />
+                        </svg>
+                    </div>
+                    <div class="service-title">Business Dashboards</div>
+                    <div class="service-desc">Real-time analytics and custom dashboards to help you make smarter
+                        decisions. Track KPIs, monitor operations, and understand your business at a glance.</div>
+                    <a href="#cta" class="learn-more">
+                        Learn More
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ───────────────── PROCESS ───────────────── -->
+    <section id="process">
+        <div class="container">
+            <div class="section-header center fade-up">
+                <div class="section-label">How It Works</div>
+                <h2 class="section-title">From Idea to <span class="gradient-text">Live in Weeks</span></h2>
+                <p class="section-sub">A proven process that keeps you informed and in control at every step — no
+                    surprises, no delays.</p>
+            </div>
+            <div class="process-steps">
+                <div class="process-step fade-up">
+                    <div class="step-number">01</div>
+                    <div class="step-title">Discovery</div>
+                    <div class="step-desc">We learn your business inside-out — your goals, pain points, customers, and
+                        competitors. A deep dive that shapes everything.</div>
+                </div>
+                <div class="process-step fade-up delay-1">
+                    <div class="step-number">02</div>
+                    <div class="step-title">Design</div>
+                    <div class="step-desc">We prototype the full experience in high fidelity. You see exactly what
+                        you're getting before a single line of code is written.</div>
+                </div>
+                <div class="process-step fade-up delay-2">
+                    <div class="step-number">03</div>
+                    <div class="step-title">Development</div>
+                    <div class="step-desc">Our engineers build with modern, scalable technology. Weekly updates keep you
+                        in the loop from day one to delivery.</div>
+                </div>
+                <div class="process-step fade-up delay-3">
+                    <div class="step-number">04</div>
+                    <div class="step-title">Launch</div>
+                    <div class="step-desc">We deploy, test thoroughly, train your team, and stay on hand for support.
+                        Your success after launch is our priority.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ───────────────── WHY CHOOSE US ───────────────── -->
+    <section id="why">
+        <div class="container">
+            <div class="section-header fade-up">
+                <div class="section-label">Our Advantage</div>
+                <h2 class="section-title">Why Businesses <span class="gradient-text">Choose MoodFlow</span></h2>
+                <p class="section-sub">We're not just developers — we're growth partners who care about your outcomes as
+                    much as you do.</p>
+            </div>
+            <div class="why-grid">
+                <div class="why-card fade-up">
+                    <div class="why-icon c-blue-solid">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#8aabff" stroke-width="2"
+                            stroke-linecap="round">
+                            <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z" />
+                            <path d="M9 12l2 2 4-4" />
+                        </svg>
+                    </div>
+                    <div>
+                        <div class="why-title">Tailored Solutions</div>
+                        <div class="why-desc">We never use off-the-shelf templates. Every project is custom-built to
+                            your exact specifications, brand, and business model.</div>
+                    </div>
+                </div>
+                <div class="why-card fade-up delay-1">
+                    <div class="why-icon c-purple-solid">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#b89fff" stroke-width="2"
+                            stroke-linecap="round">
+                            <polyline points="16 18 22 12 16 6" />
+                            <polyline points="8 6 2 12 8 18" />
+                        </svg>
+                    </div>
+                    <div>
+                        <div class="why-title">Modern Technologies</div>
+                        <div class="why-desc">React, Next.js, Node, cloud infrastructure — we use the same tech stack
+                            trusted by the world's most successful companies.</div>
+                    </div>
+                </div>
+                <div class="why-card fade-up delay-2">
+                    <div class="why-icon c-green-solid">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#06d6a0" stroke-width="2"
+                            stroke-linecap="round">
+                            <path
+                                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" />
+                        </svg>
+                    </div>
+                    <div>
+                        <div class="why-title">AI-Powered Development</div>
+                        <div class="why-desc">We leverage cutting-edge AI to ship faster without sacrificing quality —
+                            meaning lower costs and shorter timelines for you.</div>
+                    </div>
+                </div>
+                <div class="why-card fade-up delay-3">
+                    <div class="why-icon c-orange-solid">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffa600" stroke-width="2"
+                            stroke-linecap="round">
+                            <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" />
+                        </svg>
+                    </div>
+                    <div>
+                        <div class="why-title">Dedicated Support</div>
+                        <div class="why-desc">After launch, we're still in your corner. Priority support, proactive
+                            maintenance, and updates as your business evolves.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ───────────────── INDUSTRIES ───────────────── -->
+    <section id="industries">
+        <div class="container">
+            <div class="section-header center fade-up">
+                <div class="section-label">Industries We Serve</div>
+                <h2 class="section-title">Built for Your <span class="gradient-text">Industry</span></h2>
+                <p class="section-sub">We've delivered software for businesses across a wide range of sectors — and we
+                    speak your language.</p>
+            </div>
+            <div class="industries-grid">
+                <div class="industry-card fade-up">
+                    <div class="industry-emoji">🍕</div>
+                    <div>
+                        <div class="industry-name">Restaurants</div>
+                        <div class="industry-desc">Online ordering, reservations & loyalty systems</div>
+                    </div>
+                </div>
+                <div class="industry-card fade-up delay-1">
+                    <div class="industry-emoji">🦷</div>
+                    <div>
+                        <div class="industry-name">Dental Clinics</div>
+                        <div class="industry-desc">Patient portals, booking & reminder automation</div>
+                    </div>
+                </div>
+                <div class="industry-card fade-up delay-2">
+                    <div class="industry-emoji">⚖️</div>
+                    <div>
+                        <div class="industry-name">Law Firms</div>
+                        <div class="industry-desc">Client intake, case tracking & document systems</div>
+                    </div>
+                </div>
+                <div class="industry-card fade-up delay-1">
+                    <div class="industry-emoji">💪</div>
+                    <div>
+                        <div class="industry-name">Gyms & Studios</div>
+                        <div class="industry-desc">Class scheduling, memberships & progress tracking</div>
+                    </div>
+                </div>
+                <div class="industry-card fade-up delay-2">
+                    <div class="industry-emoji">🏠</div>
+                    <div>
+                        <div class="industry-name">Real Estate</div>
+                        <div class="industry-desc">Listing platforms, CRM & lead management tools</div>
+                    </div>
+                </div>
+                <div class="industry-card fade-up delay-3">
+                    <div class="industry-emoji">🛍️</div>
+                    <div>
+                        <div class="industry-name">Retail</div>
+                        <div class="industry-desc">E-commerce, inventory & customer loyalty programs</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ───────────────── TESTIMONIALS ───────────────── -->
+    <section id="testimonials">
+        <div class="container">
+            <div class="section-header center fade-up">
+                <div class="section-label">Client Stories</div>
+                <h2 class="section-title">Real Results, <span class="gradient-text">Real Businesses</span></h2>
+                <p class="section-sub">Don't take our word for it — hear from the owners who've seen their businesses
+                    transform.</p>
+            </div>
+            <div class="testimonials-grid">
+
+                <div class="testimonial-card fade-up">
+                    <div class="quote-mark">"</div>
+                    <div class="testimonial-text">MoodFlow built us a booking system that cut our no-show rate from 30%
+                        down to under 8%. The automated reminders alone have saved us thousands of dollars every month.
+                        Our front desk staff now focuses on patient care, not phone calls.</div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background: linear-gradient(135deg, #4f7cff, #7b5cf0)">SR
+                        </div>
+                        <div>
+                            <div class="stars">★★★★★</div>
+                            <div class="author-name">Dr. Sarah Rahman</div>
+                            <div class="author-company">Serenity Dental Clinic, Chicago</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card featured fade-up delay-1">
+                    <div class="quote-mark">"</div>
+                    <div class="testimonial-text">We went from a basic website to a full client intake and case-tracking
+                        platform in just 5 weeks. The system handles everything from initial consultations to document
+                        signing. Our conversion rate from inquiry to retained client jumped 47%.</div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background: linear-gradient(135deg, #7b5cf0, #a855f7)">MC
+                        </div>
+                        <div>
+                            <div class="stars">★★★★★</div>
+                            <div class="author-name">Marcus Cole, Esq.</div>
+                            <div class="author-company">Cole & Partners Law, New York</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card fade-up delay-2">
+                    <div class="quote-mark">"</div>
+                    <div class="testimonial-text">Our three-location restaurant group now has a unified online ordering
+                        system and loyalty program. Online orders are up 210% in six months. MoodFlow understood our
+                        operations immediately and delivered something we could actually use day-to-day.</div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background: linear-gradient(135deg, #06d6a0, #0aa67e)">LP
+                        </div>
+                        <div>
+                            <div class="stars">★★★★★</div>
+                            <div class="author-name">Lisa Park</div>
+                            <div class="author-company">Fired Up Restaurants Group, Austin</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ───────────────── FINAL CTA ───────────────── -->
+    <section id="cta">
+        <div class="cta-bg"></div>
+        <div class="container">
+            <div class="cta-border fade-up">
+                <div class="cta-title">Ready to Modernize<br>Your Business?</div>
+                <p class="cta-sub">Book a free 30-minute consultation. We'll analyze your current setup and show you
+                    exactly what's possible — no commitment required.</p>
+                <div class="cta-actions">
+                    <a href="mailto:hello@moodflow.dev" class="btn-cta">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M8 2v4M16 2v4M3 10h18M5 4h14a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V6a2 2 0 012-2z" />
+                        </svg>
+                        Let's Talk
+                    </a>
+                    <a href="mailto:hello@moodflow.dev" class="btn-hero-secondary"
+                        style="font-size:15px;padding:14px 28px;border-radius:10px;">
+                        hello@moodflow.dev
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ───────────────── FOOTER ───────────────── -->
+    <footer>
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-brand">
+                    <div class="footer-logo">MoodFlow</div>
+                    <p>We build custom software that helps small and medium-sized businesses grow, automate, and compete
+                        with confidence.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Custom Websites</a></li>
+                        <li><a href="#services">Booking Systems</a></li>
+                        <li><a href="#services">Workflow Automation</a></li>
+                        <li><a href="#services">Business Dashboards</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#process">Our Process</a></li>
+                        <li><a href="#why">Why MoodFlow</a></li>
+                        <li><a href="#industries">Industries</a></li>
+                        <li><a href="#testimonials">Case Studies</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Get In Touch</h4>
+                    <ul>
+                        <li><a href="mailto:hello@moodflow.dev">hello@moodflow.dev</a></li>
+                        <li><a href="#cta">Book a Call</a></li>
+                        <li><a href="#">LinkedIn</a></li>
+                        <li><a href="#">Twitter / X</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-copy">© 2025 MoodFlow. All rights reserved.</div>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Twitter">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="LinkedIn">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" />
+                            <circle cx="4" cy="4" r="2" />
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="GitHub">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
